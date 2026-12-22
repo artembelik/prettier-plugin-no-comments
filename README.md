@@ -1,5 +1,7 @@
 # prettier-plugin-no-comments
 
+[![npm version](https://img.shields.io/npm/v/prettier-plugin-no-comments?color=brightgreen)](https://www.npmjs.com/package/prettier-plugin-no-comments)
+
 Remove comments as you format code in any language [Prettier](https://prettier.io/) supports out of the box. This includes embedded code such as TypeScript in Markdown.
 
 ## Install
