@@ -1,0 +1,12 @@
+// @flow
+
+// prettier-ignore
+declare export type Point = [ number, /* keep */ number ];
+
+/** A line between two points. */
+declare export type Line = {
+  start: Point,
+  end: Point,
+};
+
+declare export function length(line: Line): number;

@@ -1,0 +1,4 @@
+.icon::before {
+  background: url(images/*delete*/star.svg);
+  content: "/* delete */";
+}

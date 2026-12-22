@@ -1,0 +1,7 @@
+{
+  "imports": {
+    /* delete */
+    "app": "./app.js",
+    "icons/": "https://cdn.example.com/icons/"
+  }
+}

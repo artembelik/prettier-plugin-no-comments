@@ -1,0 +1,7 @@
+{
+  "name": "City Guide",
+  // delete
+  "start_url": "https://example.com/guide",
+  // prettier-ignore
+  "categories": [ "travel", /* keep */ "maps" ]
+}

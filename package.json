@@ -1,0 +1,105 @@
+{
+  "name": "prettier-plugin-no-comments",
+  "version": "0.0.0-dev",
+  "private": true,
+  "author": {
+    "name": "Artem Belik",
+    "url": "https://github.com/artembelik"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artembelik/prettier-plugin-no-comments.git"
+  },
+  "description": "Prettier plugin to remove comments while preserving JSDoc, licenses and compiler directives.",
+  "keywords": [
+    "prettier",
+    "prettier-plugin",
+    "comments",
+    "remove-comments",
+    "strip-comments",
+    "comment-remover",
+    "jsdoc",
+    "javascript",
+    "typescript",
+    "jsx",
+    "tsx",
+    "flow",
+    "html",
+    "css",
+    "scss",
+    "less",
+    "postcss",
+    "markdown",
+    "mdx",
+    "vue",
+    "angular",
+    "lwc",
+    "mjml",
+    "handlebars",
+    "json",
+    "jsonc",
+    "json5",
+    "yaml",
+    "graphql"
+  ],
+  "type": "module",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./schema.json": "./schema.json"
+  },
+  "files": [
+    "dist/src",
+    "schema.json"
+  ],
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "check": "npm run lint && npm run typecheck && npm run format:check && npm test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "prepare": "tsc -p tsconfig.build.json && jiti .husky/install.ts",
+    "release": "release-it",
+    "release:preview": "release-it --dry-run --ci",
+    "test": "npm run build && node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "engines": {
+    "node": "^24.16.0"
+  },
+  "peerDependencies": {
+    "prettier": ">=3.10.1 <4"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^20.5.3",
+    "@commitlint/config-conventional": "^20.5.3",
+    "@commitlint/types": "^20.5.0",
+    "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
+    "@eslint/js": "^10.0.1",
+    "@release-it/conventional-changelog": "^12.0.2",
+    "@types/eslint-plugin-promise": "^7.3.0",
+    "@types/node": "^20.19.43",
+    "conventional-changelog-conventionalcommits": "^10.4.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-plugin-import-x": "^4.18.1",
+    "eslint-plugin-perfectionist": "^5.14.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "eslint-plugin-promise": "^7.3.0",
+    "globals": "^14.0.0",
+    "husky": "^9.1.7",
+    "jiti": "^2.6.1",
+    "lint-staged": "^16.4.0",
+    "prettier": "3.10.3",
+    "release-it": "^21.1.3",
+    "stylelint": "17.16.0",
+    "stylelint-prettier": "^5.0.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

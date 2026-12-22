@@ -1,0 +1,17 @@
+/* SPDX-License-Identifier: MIT */
+@accent: teal;
+
+.border(@width) {
+  border: @width solid @accent;
+}
+
+.button {
+  .border(1px);
+
+  &:hover {
+    color: @accent;
+  }
+}
+
+/* prettier-ignore */
+.button:focus { outline: /* keep */ 2px solid @accent; }

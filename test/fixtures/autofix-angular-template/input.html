@@ -1,0 +1,8 @@
+@if (user) {
+  <!-- prettier-ignore -->
+  <span  [title]="user.name"><!-- keep -->{{ user.initials }}</span>
+  <!-- delete -->
+  <!-- i18n: Welcome -->
+  <p>Welcome, {{ user.name }}!</p>
+  <!-- /i18n -->
+}

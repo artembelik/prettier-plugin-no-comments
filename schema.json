@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Prettier with prettier-plugin-no-comments",
+  "type": "object",
+  "allOf": [
+    { "$ref": "https://www.schemastore.org/prettierrc.json" },
+    { "$ref": "#/definitions/noCommentsOptions" }
+  ],
+  "properties": {
+    "overrides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "options": { "$ref": "#/definitions/noCommentsOptions" }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "noCommentsOptions": {
+      "type": "object",
+      "properties": {
+        "noCommentsKeepPrefixes": {
+          "description": "Preserve comments beginning with this literal word or phrase.",
+          "type": "array",
+          "items": { "type": "string" },
+          "default": []
+        },
+        "noCommentsKeepPatterns": {
+          "description": "Preserve comments matching a JavaScript regular expression without delimiters or flags.",
+          "type": "array",
+          "items": { "type": "string", "format": "regex" },
+          "default": []
+        }
+      }
+    }
+  }
+}

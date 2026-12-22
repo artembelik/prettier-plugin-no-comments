@@ -1,0 +1,7 @@
+{{#if user}}
+  {{! delete }}
+  <p>Hello, {{user.name}}!</p>
+{{else}}
+  {{! prettier-ignore }}
+  <p  class="guest">Hello, {{!-- keep --}}guest!</p>
+{{/if}}

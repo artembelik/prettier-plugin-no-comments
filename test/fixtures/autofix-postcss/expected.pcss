@@ -1,0 +1,13 @@
+/* SPDX-License-Identifier: MIT */
+@custom-media --compact (width < 40rem);
+
+.card {
+  padding: 1rem;
+
+  @media (--compact) {
+    padding: 0.5rem;
+  }
+}
+
+/* prettier-ignore */
+.card:focus { outline: /* keep */ 2px solid teal; }

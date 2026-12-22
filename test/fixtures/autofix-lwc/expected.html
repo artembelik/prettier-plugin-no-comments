@@ -1,0 +1,7 @@
+<template>
+  <template lwc:if={user}>
+    <p title={user.name}>Hello, {user.name}!</p>
+  </template>
+  <!-- prettier-ignore -->
+  <p  lwc:else>Hello, <!-- keep -->guest!</p>
+</template>

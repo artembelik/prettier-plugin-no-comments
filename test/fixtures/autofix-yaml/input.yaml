@@ -1,0 +1,13 @@
+name: Show Git reference
+# prettier-ignore
+on: [ push,
+  # keep
+  pull_request ]
+jobs:
+  show-ref:
+    runs-on: ubuntu-latest # delete
+    steps:
+      - name: Print Git reference
+        run: | # delete
+          # Shell comment
+          echo "$GITHUB_REF_NAME" # current ref

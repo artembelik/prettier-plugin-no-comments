@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Greeting</title>
+    <style>
+      /* delete embedded */
+      #greeting {
+        color: teal;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- prettier-ignore -->
+    <p  id="greeting">Hello, <!-- keep -->guest!</p>
+    <!-- delete -->
+    <script>
+      /** Updates the greeting. */
+      function greet(name) {
+        // delete embedded
+        document.getElementById("greeting").textContent = `Hello, ${name}!`;
+      }
+
+      greet("Ada");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+/* SPDX-License-Identifier: MIT */
+.notice {
+  /* delete */
+  color: var(--accent, teal);
+}
+
+.notice::before {
+  content: "/* note */";
+}
+
+/* prettier-ignore */
+.notice:hover { color: /* keep */ navy; }

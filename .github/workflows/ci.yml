@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: ESLint
+            script: lint
+          - name: Typecheck
+            script: typecheck
+          - name: Prettier
+            script: format:check
+          - name: Tests
+            script: test
+          - name: Tests with minimum Prettier
+            script: test
+            minimum: true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Install minimum supported Prettier
+        if: matrix.minimum
+        run: |
+          minimum=$(node -p "require('./package.json').peerDependencies.prettier.match(/^>=(\S+)/)[1]")
+          npm install --ignore-scripts --no-save "prettier@$minimum"
+      - run: npm run ${{ matrix.script }}
+      - uses: actions/setup-node@v7
+        if: matrix.minimum
+        with:
+          node-version: '20.19'
+      - name: Verify the built plugin on Node 20
+        if: matrix.minimum
+        run: |
+          fixture=test/fixtures/autofix-angular
+          node_modules/.bin/prettier --no-config --plugin ./dist/src/index.js --parser typescript < "$fixture/input.ts" | diff -u "$fixture/expected.ts" -

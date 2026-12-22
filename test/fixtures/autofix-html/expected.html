@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Greeting</title>
+    <style>
+      #greeting {
+        color: teal;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- prettier-ignore -->
+    <p  id="greeting">Hello, <!-- keep -->guest!</p>
+    <script>
+      /** Updates the greeting. */
+      function greet(name) {
+        document.getElementById("greeting").textContent = `Hello, ${name}!`;
+      }
+
+      greet("Ada");
+    </script>
+  </body>
+</html>

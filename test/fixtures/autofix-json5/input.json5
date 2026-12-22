@@ -1,0 +1,9 @@
+{
+  // delete
+  api: {
+    baseUrl: "https://example.com/api",
+    timeoutMs: 3000,
+  },
+  // prettier-ignore
+  retryDelays: [ 100, /* keep */ 500 ],
+}

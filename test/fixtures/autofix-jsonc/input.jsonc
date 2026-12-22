@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    /* delete */
+    "strict": true,
+    "target": "ES2022",
+  },
+  // prettier-ignore
+  "include": [ "src/**/*.ts", /* keep */ "test/**/*.ts" ],
+}

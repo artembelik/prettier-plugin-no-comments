@@ -1,0 +1,17 @@
+/* SPDX-License-Identifier: MIT */
+@mixin panel($gap) {
+  // delete
+  padding: $gap;
+}
+
+.card {
+  @include panel(1rem);
+
+  &:hover {
+    /* delete */
+    color: teal;
+  }
+}
+
+/* prettier-ignore */
+.card:focus { outline: /* keep */ 2px solid teal; }

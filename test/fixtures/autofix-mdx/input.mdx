@@ -1,0 +1,17 @@
+export const guest = "Ada"; // delete embedded
+
+# Welcome
+
+{/* prettier-ignore */}
+<strong  title="Guest">{/* keep */}{guest}</strong>
+
+{/* delete */}
+
+<p title={guest /* delete embedded */}>Hello, {guest}!</p>
+
+Inline code: `{/* literal */}`
+
+```jsx
+// delete embedded
+<Greeting name="Ada" />
+```

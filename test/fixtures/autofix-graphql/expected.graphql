@@ -1,0 +1,13 @@
+# prettier-ignore
+type User {
+  id: ID!
+  # keep
+  name: String!
+}
+
+type Query {
+  """
+  Find a user by ID.
+  """
+  user(id: ID!): User
+}
