@@ -40,4 +40,5 @@ Use TypeScript for sources, tests, scripts, and supported tool configurations. O
 ## Release Process
 
 1. Run `npm run release:preview` on a clean, up-to-date `main` to review the version and changelog.
-2. Only run `npm run release` at the owner's request. It pushes the release commit and tag. [npm publishing is disabled](.release-it.ts).
+2. Only run `npm run release` at the owner's request. Use npm 11.15.0 or later, an active npm login, and a `GITHUB_TOKEN` with contents write access.
+3. The script stages `dist/` on npm, pushes the commit and tag, and creates a GitHub Release. The owner reviews the staged package and approves publication with 2FA.

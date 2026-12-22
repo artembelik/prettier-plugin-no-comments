@@ -43,6 +43,7 @@ test('the packed plugin works with only Prettier installed', async (context) => 
   assert.deepEqual(Object.keys(manifest.peerDependencies), ['prettier']);
   assert.deepEqual(manifest.dependencies ?? {}, {});
   assert.equal(manifest.bin, undefined);
+  assert.equal(manifest.private, undefined);
   await writeFile(path.join(cwd, '.prettierrc.json'), JSON.stringify({ plugins: [pkg.name] }));
   const file = path.join(cwd, 'index.ts');
   await writeFile(file, '// delete\nexport const id:number=42;');

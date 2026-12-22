@@ -5,7 +5,7 @@ Remove comments as you format code in any language [Prettier](https://prettier.i
 ## Install
 
 ```sh
-npm install --save-dev prettier github:artembelik/prettier-plugin-no-comments
+npm install --save-dev prettier prettier-plugin-no-comments
 ```
 
 ## Configure

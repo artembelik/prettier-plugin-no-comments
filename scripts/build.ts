@@ -7,7 +7,6 @@ import manifest from '../package.json' with { type: 'json' };
 const fields = [
   'name',
   'version',
-  'private',
   'description',
   'keywords',
   'author',
